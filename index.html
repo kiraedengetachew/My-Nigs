@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#8B0000">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>የኢትዮጵያ ኦርቶዶክስ ተዋህዶ ቤ/ክ የንግስ በዓላት</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto+Sans+Ethiopic', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+            background-color: #f3e5ab; /* Parchment-ish base */
+        }
+        .parchment-texture {
+            background-color: #fdf5e6;
+            background-image: url("https://www.transparenttextures.com/patterns/old-map.png");
+        }
+        .tibeb-border {
+            border-image: repeating-linear-gradient(45deg, #8b0000, #8b0000 5px, #ffd700 5px, #ffd700 10px, #006400 10px, #006400 15px) 10;
+        }
+        .tibeb-holiday-border {
+            border: 2px solid;
+            border-image-slice: 1;
+            /* Lightened traditional colors using opacity or softer shades */
+            border-image-source: linear-gradient(to bottom right, #2e7d32 0%, #fdd835 25%, #c62828 50%, #fdd835 75%, #2e7d32 100%);
+            opacity: 0.85;
+        }
+        .manuscript-banner {
+            background-image: url("https://www.transparenttextures.com/patterns/aged-paper.png");
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-[#f3e5ab] text-[#3d2b1f] overflow-x-hidden">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
